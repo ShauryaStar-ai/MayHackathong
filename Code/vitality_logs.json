@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-05-29",
+    "sleep": 9.5,
+    "energy": 10,
+    "focus": 10,
+    "mood": 8,
+    "stress": 3,
+    "exercise": "Yes",
+    "nutrition": "Good",
+    "sexual_activity": "No",
+    "frequency": "N/A",
+    "post_feeling": "N/A",
+    "symptoms": [
+      "Body aches"
+    ]
+  }
+]
